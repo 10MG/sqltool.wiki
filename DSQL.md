@@ -263,3 +263,30 @@ WHERE #[if(:curDepartmentId == '01') 1=1]
 <p style="text-indent:2em">
 字符串参数包装转换器。用于将字符串按指定模板包装。属性params表示需要转换的参数名称，多个参数名之间使用逗号（,）分隔；属性formatter表示包装模板。默认值为“%${value}%”，其中${value}表示参数值，运行时会替换。
 </p>
+
+# 六、特别注意
+<p style="text-indent:2em">
+并非所有参数相关的SQL片段都需要使用动态片段，应该根据需要确定是否使用动态片段。例如，只允许查询本部门员工信息的情况下，当前部门（curDepartmentId）这个参数是必须的，该片段就应该静态化表示：
+</p>
+
+```xml
+<dsql>
+    <filter>
+        <eq value="ALL" params="status" />
+    </filter>
+    <converter>
+        <wrap-string params="staffName" formatter="%${value}%"/>
+    </converter>
+    <script>
+        <![CDATA[
+            SELECT
+              *
+            FROM STAFF_INFO S
+            WHERE S.DEPARTMENT_ID = :curDepartmentId
+              #[AND S.STATUS = :status]
+              #[AND S.STAFF_ID = :staffId]
+              #[AND S.STAFF_NAME LIKE :staffName]
+        ]]>
+    </script>
+</dsql>
+```
