@@ -80,3 +80,13 @@ WHERE EMAIL IS NOT NULL
 <p style="text-indent:2em">
 1.2.0以下版本不支持数据库连接池，且API大不相同，1.2.0开始支持两种常用数据库连接池Druid和DBCP2。1.2.2及以上版本全面支持分布式环境下使用数据库连接池，因而推荐使用1.2.2及以上版本。
 </p>
+
+# 五、获取Sqltool
+
+<p style="text-indent:2em">
+github开源地址:<a href="https://github.com/10MG/sqltool">https://github.com/10MG/sqltool</a>
+</p>
+
+<p style="text-indent:2em">
+maven中央仓库地址:<a href="https://mvnrepository.com/artifact/cn.tenmg/sqltool">https://mvnrepository.com/artifact/cn.tenmg/sqltool</a>
+</p>
