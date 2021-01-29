@@ -74,6 +74,7 @@ WHERE EMAIL IS NOT NULL
 # 三、数据库
 <p style="text-indent:2em">
 一些普通的查询、插入和全字段的硬更新API可以使用所有支持标准SQL的数据库，但部分ORM和分页查询等API需要依赖不同方言的实现类。1.2+已支持的数据库包括最常用的MySQL、Oracle和PostgreSQL。
+</p>
 
 数据库     | 支持版本
 ---|---
@@ -82,18 +83,15 @@ Oracle     | 1.1+
 PostgreSQL | 1.1.1+
 
 
-</p>
-
 # 四、数据库连接池
 <p style="text-indent:2em">
 1.2.0以下版本不支持数据库连接池，且API大不相同，1.2.0开始支持两种常用数据库连接池Druid和DBCP2。1.2.2及以上版本全面支持分布式环境下使用数据库连接池，因而推荐使用1.2.2及以上版本。
+</p>
 
 连接池    | 支持版本
 ---|---
 Druid     | 1.2+
 DBCP2     | 1.2+
-
-</p>
 
 # 五、获取Sqltool
 
