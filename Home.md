@@ -84,9 +84,9 @@ WHERE EMAIL IS NOT NULL
 # 五、获取Sqltool
 
 <p style="text-indent:2em">
-github开源地址:<a href="https://github.com/10MG/sqltool">https://github.com/10MG/sqltool</a>
+github开源地址：<a href="https://github.com/10MG/sqltool">https://github.com/10MG/sqltool</a>
 </p>
 
 <p style="text-indent:2em">
-maven中央仓库地址:<a href="https://mvnrepository.com/artifact/cn.tenmg/sqltool">https://mvnrepository.com/artifact/cn.tenmg/sqltool</a>
+maven中央仓库地址：<a href="https://mvnrepository.com/artifact/cn.tenmg/sqltool">https://mvnrepository.com/artifact/cn.tenmg/sqltool</a>
 </p>
