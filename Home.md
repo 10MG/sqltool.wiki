@@ -73,7 +73,7 @@ WHERE EMAIL IS NOT NULL
 等等。
 # 三、数据库
 <p style="text-indent:2em">
-一些普通的查询和插入和全字段的硬更新API可以使用所有支持标准SQL的数据库，但部分ORM和分页查询等API需要依赖不同方言的实现类。1.2+已支持的数据库包括最常用的MySQL、Oracle和PostgreSQL。
+一些普通的查询、插入和全字段的硬更新API可以使用所有支持标准SQL的数据库，但部分ORM和分页查询等API需要依赖不同方言的实现类。1.2+已支持的数据库包括最常用的MySQL、Oracle和PostgreSQL。
 </p>
 
 # 四、数据库连接池
