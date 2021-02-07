@@ -1,4 +1,4 @@
-# Object->SQL
+# 一、Object->SQL
 <p style="text-indent:2em">
 使用Java对象（列表）插入、更新、删除数据库中的数据，需要将象映射为SQL，因而需要对实体类做一些和数据库相关的配置。以员工信息表为例，我们通常需要这样配置：
 </p>
@@ -132,7 +132,7 @@ public class StaffDepartmentAuthorized implements Serializable {
 列注解，作用于Java类的属性上，用于配置属性所对应的列，主键属性也需要配置列。
 </p>
 
-# SQL->Object
+# 二、SQL->Object
 <p style="text-indent:2em">
 SQL查询结果映射为Java对象采用业界常用的将使用下划线分隔不同单词的列名（如：STAFF_ID）转换为驼峰表示的属性名（如：staffId），再按照属性名匹配类的属性。请注意，这里的映射关系和@Column配置的name属性没有关系。如果超类和子类同时存在属性名相同的属性优先匹配子类的属性。这样做是不推荐的，而且会产生很多意想不到的其他问题。下面给出一个SQL->Object的例子，有如下SQL/DSQL：
 </p>
