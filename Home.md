@@ -81,7 +81,8 @@ WHERE EMAIL IS NOT NULL
 Mysql      | 1.0+
 Oracle     | 1.1+
 PostgreSQL | 1.1.1+
-SQLServer | 1.2.4+
+SQLServer  | 1.2.4+
+SQLite     | 1.5.1+
 
 
 # 四、数据库连接池
